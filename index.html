@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eaf5fb">
+<title>TinyTutor</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="sky-decor" aria-hidden="true">
+    <span class="cloud cloud-1"></span>
+    <span class="cloud cloud-2"></span>
+    <span class="cloud cloud-3"></span>
+  </div>
+
+  <header class="app-header">
+    <h1 class="logo">TinyTutor</h1>
+    <nav class="main-nav">
+      <button id="nav-library" class="nav-btn active">Library</button>
+      <button id="nav-garden" class="nav-btn">My Garden</button>
+    </nav>
+  </header>
+
+  <main id="app-root">
+
+    <section id="view-library" class="view">
+      <div class="hello">
+        <p class="hello-title">What do you want to learn today?</p>
+        <p class="hello-sub">Tap a picture to start!</p>
+      </div>
+      <div class="search-bar">
+        <input id="search-input" type="text" placeholder="Search a topic... (gravity, money, germs)" aria-label="Search a topic">
+      </div>
+      <div id="concept-grid" class="concept-grid"></div>
+    </section>
+
+    <section id="view-lesson" class="view hidden">
+      <button id="back-to-library" class="back-btn">&larr; Back to Library</button>
+      <div id="lesson-card" class="lesson-card"></div>
+    </section>
+
+    <section id="view-garden" class="view hidden">
+      <h2 class="garden-title">My Learning Garden</h2>
+      <div id="garden-stats" class="garden-stats"></div>
+      <div id="garden-grid" class="garden-grid"></div>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    <p>TinyTutor — learn anything, simply. Works offline. No data leaves your device.</p>
+  </footer>
+
+  <script src="js/data/concepts.js"></script>
+  <script src="js/modules/conceptStore.js"></script>
+  <script src="js/modules/visual.js"></script>
+  <script src="js/modules/voice.js"></script>
+  <script src="js/modules/quiz.js"></script>
+  <script src="js/modules/progress.js"></script>
+  <script src="js/modules/lessonRenderer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
